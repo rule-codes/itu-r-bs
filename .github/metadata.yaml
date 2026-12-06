@@ -1,0 +1,6 @@
+# .github/metadata.yaml
+description: "Shared namespace for ITU-R Recommendations of series BS (broadcasting service, sound)."
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards
