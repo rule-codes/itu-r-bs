@@ -21,7 +21,7 @@ let package = Package(
         .target(
             name: "ITU-R BS",
             dependencies: [
-                .product(name: "ITU-R", package: "itu-r")
+                .product(name: "ITU R", package: "itu-r")
             ]
         ),
         .testTarget(
